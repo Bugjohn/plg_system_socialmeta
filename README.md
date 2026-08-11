@@ -19,8 +19,6 @@ For maximum compatibility with X Cards, prefer JPG or PNG social images. WebP im
 ## Version 1.1.0
 
 - Added ORKA CS branding in the plugin administration
-- Added locally bundled ORKA logo
-- Added link to https://orkacs.com
 - Added French and English branding strings
 
 WebP-to-JPG conversion is not included in this version and is planned for a later release.
