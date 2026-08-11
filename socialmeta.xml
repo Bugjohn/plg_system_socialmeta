@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>PLG_SYSTEM_SOCIALMETA</name>
+    <author>ORKA CS</author>
+    <creationDate>August 2026</creationDate>
+    <copyright>Copyright (C) 2026 ORKA CS. All rights reserved.</copyright>
+    <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+    <authorEmail></authorEmail>
+    <authorUrl>https://orkacs.com</authorUrl>
+    <version>1.1.0</version>
+    <description>PLG_SYSTEM_SOCIALMETA_XML_DESCRIPTION</description>
+    <namespace path="src">OrkaCS\Plugin\System\SocialMeta</namespace>
+
+    <files>
+        <folder plugin="socialmeta">services</folder>
+        <folder>src</folder>
+        <folder>language</folder>
+    </files>
+
+    <media destination="plg_system_socialmeta" folder="media">
+        <folder>images</folder>
+    </media>
+
+    <languages>
+        <language tag="en-GB">language/en-GB/plg_system_socialmeta.ini</language>
+        <language tag="en-GB">language/en-GB/plg_system_socialmeta.sys.ini</language>
+        <language tag="fr-FR">language/fr-FR/plg_system_socialmeta.ini</language>
+        <language tag="fr-FR">language/fr-FR/plg_system_socialmeta.sys.ini</language>
+    </languages>
+
+    <config>
+        <fields name="params">
+            <fieldset name="basic" addfieldprefix="OrkaCS\Plugin\System\SocialMeta\Field">
+                <field
+                    name="orka_branding"
+                    type="branding"
+                />
+                <field
+                    name="enable_open_graph"
+                    type="radio"
+                    label="PLG_SYSTEM_SOCIALMETA_FIELD_ENABLE_OG_LABEL"
+                    description="PLG_SYSTEM_SOCIALMETA_FIELD_ENABLE_OG_DESC"
+                    default="1"
+                    layout="joomla.form.field.radio.switcher"
+                >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+
+                <field
+                    name="enable_x"
+                    type="radio"
+                    label="PLG_SYSTEM_SOCIALMETA_FIELD_ENABLE_X_LABEL"
+                    description="PLG_SYSTEM_SOCIALMETA_FIELD_ENABLE_X_DESC"
+                    default="1"
+                    layout="joomla.form.field.radio.switcher"
+                >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+
+                <field
+                    name="fallback_image"
+                    type="media"
+                    label="PLG_SYSTEM_SOCIALMETA_FIELD_FALLBACK_IMAGE_LABEL"
+                    description="PLG_SYSTEM_SOCIALMETA_FIELD_FALLBACK_IMAGE_DESC"
+                    directory="images"
+                />
+
+                <field
+                    name="description_length"
+                    type="number"
+                    label="PLG_SYSTEM_SOCIALMETA_FIELD_DESCRIPTION_LENGTH_LABEL"
+                    description="PLG_SYSTEM_SOCIALMETA_FIELD_DESCRIPTION_LENGTH_DESC"
+                    default="200"
+                    min="80"
+                    max="300"
+                    step="10"
+                />
+            </fieldset>
+        </fields>
+    </config>
+</extension>
